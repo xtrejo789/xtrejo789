@@ -52,7 +52,7 @@ I work across software and hardware, specializing in **embedded and autonomous s
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white) ![EasyEDA](https://img.shields.io/badge/EasyEDA-1765F6?style=for-the-badge&logo=easyeda&logoColor=white) ![Shapr3D](https://img.shields.io/badge/Shapr3D-333333?style=for-the-badge)
 
 ## 🤝 Teams
-**RoBorregos** (2023 – 2026) · **Space Makers** (2023 – 2026) · **VantTec** (until 2026)
+**RoBorregos** (2023 – 2026) · **Space Makers** (2023 – 2026) · **VantTec** (2024 – 2026)
 
 ## 🌎 Languages
 🇲🇽 Spanish (native) · 🇺🇸 English (advanced, C1)
