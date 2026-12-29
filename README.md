@@ -12,16 +12,40 @@ I work across software and hardware, specializing in **embedded and autonomous s
 ## 🚀 Featured projects
 <sub>Click any picture to see videos, reports and details in my portfolio.</sub>
 
+### 🚀 Space Engineering
 <table>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/aleri.jpg" alt="Autonomous Forklift"></a><br><b>Autonomous Forklift</b><br><sub>ROS2 · LiDAR · FPGA · YOLOv8</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/jetson.jpg" alt="Autonomous Driving Robot"></a><br><b>Autonomous Driving Robot</b><br><sub>Jetson Nano · ROS2 · YOLOv8</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/waypoint.jpg" alt="Waypoint Tractor"></a><br><b>Waypoint Tractor</b><br><sub>STM32H755 · CAN · John Deere</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/birds.jpg" alt="BIRDS-TM CubeSat Mission" width="100%"></a><br><b>BIRDS-TM CubeSat Mission</b><br><sub>Systems Engineering · Japan</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/gyro.jpg" alt="CubeSat Gyroscope Payload" width="100%"></a><br><b>CubeSat Gyroscope Payload</b><br><sub>STM32 · I2C · UART · SPI</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/iasp.jpg" alt="International Air and Space Program 2024" width="100%"></a><br><b>International Air and Space Program 2024</b><br><sub>Huntsville, Alabama</sub></td>
 </tr>
 <tr>
-<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/gyro.jpg" alt="CubeSat Gyroscope Payload"></a><br><b>CubeSat Gyroscope Payload</b><br><sub>STM32 · I2C · UART · SPI</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/robosub.jpg" alt="RoboSub Electronics"></a><br><b>RoboSub Electronics</b><br><sub>4-layer PCB · CAN · VantTec</sub></td>
-<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/larc.jpg" alt="LARC 2024 PCB"></a><br><b>LARC 2024 PCB</b><br><sub>2nd place in Mexico</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/cubesat.jpg" alt="Space Science Payload Competition 2024" width="100%"></a><br><b>Space Science Payload Competition 2024</b><br><sub>Bronze medal · Hong Kong</sub></td>
+</tr>
+</table>
+
+### 🔧 Hardware Engineering
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/larc.jpg" alt="IEEE LARC Open Challenge 2024" width="100%"></a><br><b>IEEE LARC Open Challenge 2024</b><br><sub>2nd place in Mexico</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/omni.jpg" alt="Omnidirectional Navigation Base" width="100%"></a><br><b>Omnidirectional Navigation Base</b><br><sub>ESP32-S3 · KiCad</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/robosub.jpg" alt="RoboSub Electronics" width="100%"></a><br><b>RoboSub Electronics</b><br><sub>4-layer PCB · CAN · VantTec</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/iot.jpg" alt="Internet of Things Project" width="100%"></a><br><b>Internet of Things Project</b><br><sub>5 × ESP8266 · RFID · Wi-Fi</sub></td>
+</tr>
+</table>
+
+### 💻 Software Engineering
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/aleri.jpg" alt="Autonomous Forklift" width="100%"></a><br><b>Autonomous Forklift</b><br><sub>ROS2 · LiDAR · FPGA · YOLOv8</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/jetson.jpg" alt="Autonomous Driving Robot" width="100%"></a><br><b>Autonomous Driving Robot</b><br><sub>Jetson Nano · ROS2 · YOLOv8</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/waypoint.jpg" alt="Waypoint Tractor" width="100%"></a><br><b>Waypoint Tractor</b><br><sub>STM32H755 · CAN · John Deere</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/engine.jpg" alt="Engine Simulation (STM32)" width="100%"></a><br><b>Engine Simulation (STM32)</b><br><sub>Raspberry Pi 4 · John Deere</sub></td>
+<td width="33%" align="center" valign="top"><a href="https://xtrejo789.github.io/"><img src="assets/fpga.jpg" alt="Engine Simulation (FPGA)" width="100%"></a><br><b>Engine Simulation (FPGA)</b><br><sub>VHDL · Unity 3D · John Deere</sub></td>
 </tr>
 </table>
 
@@ -52,7 +76,7 @@ I work across software and hardware, specializing in **embedded and autonomous s
 ![KiCad](https://img.shields.io/badge/KiCad-314CB0?style=for-the-badge&logo=kicad&logoColor=white) ![EasyEDA](https://img.shields.io/badge/EasyEDA-1765F6?style=for-the-badge&logo=easyeda&logoColor=white) ![Shapr3D](https://img.shields.io/badge/Shapr3D-333333?style=for-the-badge)
 
 ## 🤝 Teams
-**RoBorregos** (2023 – 2026) · **Space Makers** (2023 – 2026) · **VantTec** (until 2026)
+**RoBorregos** (2023 – 2026) · **Space Makers** (2023 – 2026) · **VantTec** (2023 – 2026)
 
 ## 🌎 Languages
 🇲🇽 Spanish (native) · 🇺🇸 English (advanced, C1)
